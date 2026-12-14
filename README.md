@@ -1,14 +1,4 @@
 🏗️ ArchAI Studio – AI-Powered 3D Architecture & Interior Design Platform
-
-<p align="center">
-  <b>Design Smarter. Visualize Better. Build with AI.</b>
-</p>
-<p align="center">
-  An interactive 3D architecture and interior design platform powered by Artificial Intelligence and modern web technologies.
-</p>
-
-⸻
-
 📌 About The Project
 
 ArchAI Studio is an AI-powered 3D architecture and interior design web application that allows users to create, customize, and visualize building designs in an interactive 3D environment.
