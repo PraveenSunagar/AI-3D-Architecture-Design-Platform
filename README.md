@@ -103,20 +103,7 @@ Mongoose	Database Modeling
 Gemini API	AI Integration
 Scikit-learn	Not currently required by the implemented architecture
 
-📂 Project Structure
 
-ArchAI-Studio/
-│
-├── client/
-│   ├── src/
-│   │   ├── components/
-│   │   ├── pages/
-│   │   ├── editor/
-│   │   ├── dashboard/
-│   │   ├── assets/
-│   │   └── App.tsx
-│   └── package.json
-│
 ├── server/
 │   ├── src/
 │   │   ├── auth.ts
