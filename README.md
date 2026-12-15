@@ -103,21 +103,6 @@ Mongoose	Database Modeling
 Gemini API	AI Integration
 Scikit-learn	Not currently required by the implemented architecture
 
-
-├── server/
-│   ├── src/
-│   │   ├── auth.ts
-│   │   ├── projects.ts
-│   │   ├── ai.ts
-│   │   ├── db.ts
-│   │   ├── storage.ts
-│   │   └── index.ts
-│   ├── data/
-│   └── package.json
-│
-├── package.json
-└── README.md
-
 The structure above represents the main project organization; individual components and files may vary.
 
 ⚙️ Installation & Setup
